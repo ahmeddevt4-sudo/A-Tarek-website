@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الخدمات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="services">
+  <div class="preloader"><div class="pulse"><i class="fa-solid fa-heart-pulse"></i></div></div>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="reveal">خدماتنا الطبية</h1>
+        <p class="reveal">كل ما تحتاجه من رعاية صحية في مكان واحد</p>
+        <div class="breadcrumb reveal"><a href="index.html">الرئيسية</a><i class="fa-solid fa-angle-left"></i><span>الخدمات</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="sub"><i class="fa-solid fa-briefcase-medical"></i> تخصصاتنا</span>
+          <h2>اختر التخصص المناسب لك</h2>
+        </div>
+        <!-- الفلاتر والكروت بتتولد تلقائيًا من script.js -->
+        <div class="filters reveal" id="serviceFilters"></div>
+        <div class="grid grid-3" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- خطوات الحجز -->
+    <section class="bg-alt">
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="sub"><i class="fa-solid fa-route"></i> بخطوات بسيطة</span>
+          <h2>كيف تحصل على الخدمة؟</h2>
+        </div>
+        <div class="grid grid-4">
+          <div class="step reveal"><div class="step-num"><i class="fa-solid fa-hand-pointer"></i></div><h3>اختر الخدمة</h3><p>حدد التخصص والخدمة المناسبة لحالتك.</p></div>
+          <div class="step reveal"><div class="step-num"><i class="fa-solid fa-calendar-days"></i></div><h3>احجز موعدك</h3><p>اختر الطبيب واليوم والوقت المناسب.</p></div>
+          <div class="step reveal"><div class="step-num"><i class="fa-solid fa-house-medical"></i></div><h3>احضر في موعدك</h3><p>استقبال سريع بدون انتظار طويل.</p></div>
+          <div class="step reveal"><div class="step-num"><i class="fa-solid fa-notes-medical"></i></div><h3>تابع حالتك</h3><p>متابعة مستمرة حتى التعافي الكامل.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta reveal zoom">
+          <div><h2>لم تجد الخدمة التي تبحث عنها؟</h2><p>تواصل معنا وسنساعدك في الوصول للتخصص المناسب.</p></div>
+          <div class="hero-btns">
+            <a href="contact.html" class="btn btn-light"><i class="fa-solid fa-envelope"></i> تواصل معنا</a>
+            <a data-wa class="btn btn-outline-light"><i class="fa-brands fa-whatsapp"></i> واتساب</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سلة الدفع</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cart">
+  <div class="preloader"><div class="pulse"><i class="fa-solid fa-heart-pulse"></i></div></div>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="reveal">سلة الدفع</h1>
+        <p class="reveal">راجع خدماتك واختر طريقة الدفع المناسبة</p>
+        <div class="breadcrumb reveal"><a href="index.html">الرئيسية</a><i class="fa-solid fa-angle-left"></i><span>السلة</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div id="receipt" class="receipt" hidden></div>
+        <div class="cart-layout">
+          <div>
+            <div class="form-card">
+              <h3 class="form-title"><i class="fa-solid fa-cart-shopping"></i> خدماتك</h3>
+              <div id="cartItems"></div>
+            </div>
+            <div class="form-card" id="ordersCard" style="margin-top:24px" hidden>
+              <h3 class="form-title"><i class="fa-solid fa-receipt"></i> طلباتي السابقة</h3>
+              <div id="ordersList"></div>
+            </div>
+          </div>
+
+          <aside id="checkoutWrap" hidden>
+            <form class="form-card" id="checkoutForm" novalidate>
+              <h3 class="form-title"><i class="fa-solid fa-credit-card"></i> إتمام الدفع</h3>
+              <div class="sum-row"><span>عدد الخدمات</span><strong id="itemsCount">0</strong></div>
+              <div class="sum-row total"><span>الإجمالي</span><strong id="grandTotal">0 ج</strong></div>
+
+              <div id="custInfo" class="form-grid one">
+                <div class="form-group"><label for="cname">الاسم *</label><input class="input" id="cname" data-rule="name" placeholder="اسمك بالكامل"><span class="error-msg"></span></div>
+                <div class="form-group"><label for="cphone">رقم الموبايل *</label><input class="input" id="cphone" type="tel" data-rule="phone" placeholder="01xxxxxxxxx"><span class="error-msg"></span></div>
+              </div>
+
+              <span class="pay-label">طريقة الدفع</span>
+              <div class="pay-options">
+                <label class="pay-opt"><input type="radio" name="pay" value="card" checked><i class="fa-solid fa-credit-card"></i> بطاقة بنكية</label>
+                <label class="pay-opt"><input type="radio" name="pay" value="wallet"><i class="fa-solid fa-mobile-screen"></i> محفظة إلكترونية</label>
+                <label class="pay-opt"><input type="radio" name="pay" value="cash"><i class="fa-solid fa-money-bill-wave"></i> الدفع في العيادة</label>
+              </div>
+
+              <div id="cardFields" class="form-grid">
+                <div class="form-group full"><label for="cardname">الاسم على البطاقة *</label><input class="input" id="cardname" data-rule="name" autocomplete="cc-name"><span class="error-msg"></span></div>
+                <div class="form-group full"><label for="cardnum">رقم البطاقة *</label><input class="input" id="cardnum" data-rule="cardnum" inputmode="numeric" autocomplete="cc-number" placeholder="0000 0000 0000 0000"><span class="error-msg"></span></div>
+                <div class="form-group"><label for="expiry">الانتهاء *</label><input class="input" id="expiry" data-rule="expiry" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/YY"><span class="error-msg"></span></div>
+                <div class="form-group"><label for="cvc">CVC *</label><input class="input" id="cvc" data-rule="cvc" inputmode="numeric" autocomplete="cc-csc" placeholder="123"><span class="error-msg"></span></div>
+              </div>
+              <div id="walletFields" hidden>
+                <div class="form-group"><label for="walletphone">رقم المحفظة *</label><input class="input" id="walletphone" type="tel" data-rule="phone" placeholder="01xxxxxxxxx"><span class="error-msg"></span></div>
+              </div>
+              <p class="pay-note" id="cashNote" hidden><i class="fa-solid fa-circle-info"></i> سيتم دفع المبلغ كاملًا عند الحضور للعيادة.</p>
+
+              <button type="submit" class="btn btn-primary btn-block" id="payBtn"></button>
+              <p class="demo-note"><i class="fa-solid fa-shield-halved"></i> وضع تجريبي: لا يتم خصم أي مبلغ، ولا يتم حفظ بيانات البطاقة.</p>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الرئيسية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <div class="preloader"><div class="pulse"><i class="fa-solid fa-heart-pulse"></i></div></div>
+  <header id="site-header"></header>
+
+  <main>
+    <!-- الهيرو -->
+    <section class="hero">
+      <div class="blob blob-1"></div><div class="blob blob-2"></div>
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="badge reveal"><i class="fa-solid fa-shield-heart"></i> رعاية طبية بمعايير عالمية</span>
+          <h1 class="reveal" style="animation-delay:.1s">صحتك تستحق<br><span class="grad-text typing" data-words="أفضل رعاية,اهتمامًا حقيقيًا,خبرة تثق بها"></span></h1>
+          <p class="reveal" style="animation-delay:.2s">نخبة من الأطباء الاستشاريين وأحدث الأجهزة الطبية في مكان واحد. احجز موعدك أونلاين في أقل من دقيقة، ودع صحتك في أيدٍ أمينة.</p>
+          <div class="hero-btns reveal" style="animation-delay:.3s">
+            <a href="booking.html" class="btn btn-primary"><i class="fa-solid fa-calendar-check"></i> احجز موعدك الآن</a>
+            <a href="services.html" class="btn btn-outline">اكتشف خدماتنا <i class="fa-solid fa-arrow-left"></i></a>
+          </div>
+          <div class="hero-stats reveal" style="animation-delay:.4s">
+            <div><strong>+15</strong><span>سنة خبرة</span></div>
+            <div><strong>+12K</strong><span>مريض سعيد</span></div>
+            <div><strong>4.9</strong><span>تقييم المرضى</span></div>
+          </div>
+        </div>
+        <div class="hero-visual reveal zoom">
+          <!-- تقدر تحط صورة الدكتور هنا بدل الأيقونة -->
+          <div class="hero-circle"><i class="fa-solid fa-user-doctor"></i></div>
+          <div class="float-card fc-1"><i class="fa-solid fa-award"></i><div><strong>أطباء معتمدون</strong><small>زمالات دولية</small></div></div>
+          <div class="float-card fc-2"><i class="fa-solid fa-bolt"></i><div><strong>حجز فوري</strong><small>بدون انتظار</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- المميزات -->
+    <section class="features">
+      <div class="container">
+        <div class="grid grid-4 features-box">
+          <div class="feature reveal"><i class="fa-solid fa-user-doctor"></i><div><h4>أطباء متخصصون</h4><p>استشاريون بخبرات كبيرة</p></div></div>
+          <div class="feature reveal"><i class="fa-solid fa-microscope"></i><div><h4>أحدث الأجهزة</h4><p>تشخيص دقيق وسريع</p></div></div>
+          <div class="feature reveal"><i class="fa-solid fa-calendar-check"></i><div><h4>حجز أونلاين</h4><p>اختر موعدك بسهولة</p></div></div>
+          <div class="feature reveal"><i class="fa-solid fa-headset"></i><div><h4>دعم متواصل</h4><p>نرد على استفساراتك</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- الخدمات -->
+    <section>
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="sub"><i class="fa-solid fa-briefcase-medical"></i> خدماتنا</span>
+          <h2>خدمات طبية متكاملة</h2>
+          <p>نقدم مجموعة شاملة من الخدمات الطبية بأعلى معايير الجودة والأمان.</p>
+        </div>
+        <div class="grid grid-3" id="servicesGrid" data-limit="6"></div>
+        <div class="center reveal"><a href="services.html" class="btn btn-outline">عرض كل الخدمات <i class="fa-solid fa-arrow-left"></i></a></div>
+      </div>
+    </section>
+
+    <!-- العدادات -->
+    <section class="counters">
+      <div class="container grid grid-4">
+        <div class="counter reveal"><i class="fa-solid fa-face-smile"></i><h3 data-target="12000" data-suffix="+">0</h3><p>مريض سعيد</p></div>
+        <div class="counter reveal"><i class="fa-solid fa-user-doctor"></i><h3 data-target="25" data-suffix="+">0</h3><p>طبيب متخصص</p></div>
+        <div class="counter reveal"><i class="fa-solid fa-award"></i><h3 data-target="15" data-suffix="+">0</h3><p>سنة خبرة</p></div>
+        <div class="counter reveal"><i class="fa-solid fa-star"></i><h3 data-target="98" data-suffix="%">0</h3><p>نسبة رضا المرضى</p></div>
+      </div>
+    </section>
+
+    <!-- لماذا نحن -->
+    <section class="bg-alt">
+      <div class="container split">
+        <div class="img-box reveal right">
+          <i class="fa-solid fa-hospital"></i>
+          <div class="exp"><strong>+15</strong><span>سنة من الخبرة</span></div>
+        </div>
+        <div class="split-text reveal left">
+          <span class="sub-label"><i class="fa-solid fa-circle-question"></i> لماذا نحن؟</span>
+          <h2 class="h2">لماذا يختارنا مرضانا؟</h2>
+          <p class="muted">نؤمن أن كل مريض يستحق رعاية شخصية واهتمامًا حقيقيًا، لذلك نجمع بين الخبرة الطبية والتكنولوجيا الحديثة.</p>
+          <ul class="check-list">
+            <li><i class="fa-solid fa-circle-check"></i><div><strong>تشخيص دقيق</strong><p>فحوصات شاملة بأحدث الأجهزة.</p></div></li>
+            <li><i class="fa-solid fa-circle-check"></i><div><strong>مواعيد منضبطة</strong><p>احترام وقتك بدون انتظار طويل.</p></div></li>
+            <li><i class="fa-solid fa-circle-check"></i><div><strong>أسعار مناسبة</strong><p>خدمة مميزة بتكلفة عادلة وواضحة.</p></div></li>
+            <li><i class="fa-solid fa-circle-check"></i><div><strong>متابعة بعد الكشف</strong><p>نتابع حالتك حتى التعافي الكامل.</p></div></li>
+          </ul>
+          <a href="about.html" class="btn btn-primary">اعرف أكثر عنا <i class="fa-solid fa-arrow-left"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- الأطباء -->
+    <section>
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="sub"><i class="fa-solid fa-user-doctor"></i> فريقنا الطبي</span>
+          <h2>نخبة من أفضل الأطباء</h2>
+          <p>فريق من الاستشاريين والأخصائيين ذوي الخبرة الطويلة.</p>
+        </div>
+        <div class="grid grid-3" id="doctorsGrid" data-limit="3"></div>
+        <div class="center reveal"><a href="doctors.html" class="btn btn-outline">كل الأطباء <i class="fa-solid fa-arrow-left"></i></a></div>
+      </div>
+    </section>
+
+    <!-- آراء المرضى -->
+    <section class="bg-alt">
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="sub"><i class="fa-solid fa-comments"></i> آراء المرضى</span>
+          <h2>ماذا يقول مرضانا عنا؟</h2>
+        </div>
+        <div class="slider reveal" id="testimonials">
+          <div class="slides"></div>
+          <div class="slider-controls">
+            <button class="slider-btn prev" aria-label="السابق"><i class="fa-solid fa-arrow-right"></i></button>
+            <div class="slider-dots"></div>
+            <button class="slider-btn next" aria-label="التالي"><i class="fa-solid fa-arrow-left"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section>
+      <div class="container">
+        <div class="cta reveal zoom">
+          <div><h2>تحتاج استشارة طبية؟</h2><p>فريقنا جاهز للرد على استفساراتك وحجز موعدك فورًا.</p></div>
+          <div class="hero-btns">
+            <a href="booking.html" class="btn btn-light"><i class="fa-solid fa-calendar-plus"></i> احجز الآن</a>
+            <a data-tel class="btn btn-outline-light"><i class="fa-solid fa-phone"></i> <span data-config="phone"></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="script.js"></script>
+</body>
+</html>

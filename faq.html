@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الأسئلة الشائعة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="faq">
+  <div class="preloader"><div class="pulse"><i class="fa-solid fa-heart-pulse"></i></div></div>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="reveal">الأسئلة الشائعة</h1>
+        <p class="reveal">إجابات لأكثر الأسئلة التي تصلنا من المرضى</p>
+        <div class="breadcrumb reveal"><a href="index.html">الرئيسية</a><i class="fa-solid fa-angle-left"></i><span>الأسئلة الشائعة</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container faq-wrap">
+        <div class="search-box reveal">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input class="input" id="faqSearch" type="search" placeholder="ابحث عن سؤالك...">
+        </div>
+        <div id="faqList"></div>
+      </div>
+    </section>
+
+    <section class="bg-alt">
+      <div class="container">
+        <div class="section-title reveal">
+          <span class="sub"><i class="fa-solid fa-comments"></i> آراء المرضى</span>
+          <h2>تجارب حقيقية</h2>
+        </div>
+        <div class="slider reveal" id="testimonials">
+          <div class="slides"></div>
+          <div class="slider-controls">
+            <button class="slider-btn prev" aria-label="السابق"><i class="fa-solid fa-arrow-right"></i></button>
+            <div class="slider-dots"></div>
+            <button class="slider-btn next" aria-label="التالي"><i class="fa-solid fa-arrow-left"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta reveal zoom">
+          <div><h2>لم تجد إجابة سؤالك؟</h2><p>راسلنا وسيرد عليك فريقنا في أسرع وقت.</p></div>
+          <div class="hero-btns">
+            <a href="contact.html" class="btn btn-light"><i class="fa-solid fa-envelope"></i> أرسل سؤالك</a>
+            <a data-wa class="btn btn-outline-light"><i class="fa-brands fa-whatsapp"></i> واتساب</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="script.js"></script>
+</body>
+</html>

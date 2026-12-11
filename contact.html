@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تواصل معنا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+  <div class="preloader"><div class="pulse"><i class="fa-solid fa-heart-pulse"></i></div></div>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="reveal">تواصل معنا</h1>
+        <p class="reveal">نحن هنا للإجابة على كل استفساراتك</p>
+        <div class="breadcrumb reveal"><a href="index.html">الرئيسية</a><i class="fa-solid fa-angle-left"></i><span>تواصل معنا</span></div>
+      </div>
+    </section>
+
+    <!-- بيانات التواصل -->
+    <section>
+      <div class="container grid grid-4">
+        <div class="card service-card info-card reveal"><div class="service-icon"><i class="fa-solid fa-phone"></i></div><h3>اتصل بنا</h3><a data-tel data-config="phone"></a></div>
+        <div class="card service-card info-card reveal"><div class="service-icon"><i class="fa-brands fa-whatsapp"></i></div><h3>واتساب</h3><a data-wa>راسلنا الآن</a></div>
+        <div class="card service-card info-card reveal"><div class="service-icon"><i class="fa-solid fa-envelope"></i></div><h3>البريد الإلكتروني</h3><a data-mail data-config="email"></a></div>
+        <div class="card service-card info-card reveal"><div class="service-icon"><i class="fa-solid fa-location-dot"></i></div><h3>العنوان</h3><p data-config="address"></p></div>
+      </div>
+    </section>
+
+    <!-- الفورم والخريطة -->
+    <section class="bg-alt">
+      <div class="container contact-grid">
+        <form class="form-card reveal right" id="contactForm" novalidate>
+          <h3 class="form-title"><i class="fa-solid fa-paper-plane"></i> أرسل لنا رسالة</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="cname">الاسم *</label>
+              <input class="input" id="cname" data-rule="name" placeholder="اسمك بالكامل">
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-group">
+              <label for="cphone">رقم الموبايل *</label>
+              <input class="input" id="cphone" type="tel" data-rule="phone" placeholder="01xxxxxxxxx">
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-group full">
+              <label for="cemail">البريد الإلكتروني</label>
+              <input class="input" id="cemail" type="email" data-rule="email" placeholder="example@mail.com">
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-group full">
+              <label for="csubject">الموضوع *</label>
+              <select class="input" id="csubject" data-rule="required">
+                <option value="">اختر الموضوع</option>
+                <option>استفسار عن خدمة</option>
+                <option>استفسار عن موعد</option>
+                <option>شكوى أو اقتراح</option>
+                <option>أخرى</option>
+              </select>
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-group full">
+              <label for="cmessage">رسالتك *</label>
+              <textarea class="input" id="cmessage" data-rule="message" placeholder="اكتب رسالتك هنا..."></textarea>
+              <span class="error-msg"></span>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block"><i class="fa-solid fa-paper-plane"></i> إرسال الرسالة</button>
+        </form>
+
+        <div class="reveal left">
+          <div class="map">
+            <!-- غيّر كلمة Cairo لعنوان العيادة، أو حط كود التضمين من Google Maps -->
+            <iframe src="https://www.google.com/maps?q=Cairo&output=embed" loading="lazy" title="موقع العيادة" allowfullscreen></iframe>
+          </div>
+          <div class="form-card side-card" style="margin-top:24px">
+            <h3 class="form-title"><i class="fa-regular fa-clock"></i> مواعيد العمل</h3>
+            <ul class="hours" data-hours></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="script.js"></script>
+</body>
+</html>
